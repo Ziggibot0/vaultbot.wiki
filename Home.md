@@ -41,8 +41,9 @@ Two pillars:
 
 ## Feature highlights
 
-- **Answers from your vault** — fused retrieval (vector + wikilink graph +
-  backlinks) pulls a connected subgraph, not just keyword matches.
+- **Answers from your vault** — fused retrieval (vector + lexical BM25 +
+  wikilink graph + backlinks) pulls a connected subgraph, not just keyword
+  matches.
 - **Researches the web** — when the vault is thin, it digs multiple
   sources, corroborates them, and writes a permanent sourced note.
   Keyless by default; optional Tavily/SearXNG backends.
@@ -69,7 +70,7 @@ Two pillars:
 | [[Installation]] | One-command setup on Windows, macOS, or Linux |
 | [[Configuration]] | Every `.env` variable and what it does |
 | [[Architecture]] | How the two processes, agentic loop, and subsystems fit together |
-| [[Retrieval]] | Fused vector + graph retrieval, context budgeting, calibration |
+| [[Retrieval]] | Fused vector + lexical + graph retrieval, context budgeting, calibration |
 | [[Research-Engine]] | Multi-round keyless web research, source corroboration |
 | [[Self-Improvement]] | Safe code editing, tool creation, rollback |
 | [[Procedures]] | The procedure engine, cartridge routing, and library |
