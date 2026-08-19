@@ -1,0 +1,15 @@
+**VaultBot Wiki**
+
+- [[Home]]
+- [[Installation]]
+- [[Configuration]]
+- [[Architecture]]
+- [[Retrieval]]
+- [[Research-Engine]]
+- [[Self-Improvement]]
+- [[Procedures]]
+- [[Provider-Registry]]
+- [[Safety-and-Security]]
+- [[Directives]]
+- [[Troubleshooting]]
+- [[Contributing]]
