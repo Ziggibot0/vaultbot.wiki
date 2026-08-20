@@ -85,7 +85,7 @@ If you find a security vulnerability, please **do not** open a public
 GitHub issue. Report it privately:
 
 - **GitHub Security Advisory**: Go to the
-  [Security tab](https://github.com/ziggibot-uni/vaultbot/security/advisories)
+  [Security tab](https://github.com/Ziggibot0/vaultbot/security/advisories)
   and click "Report a vulnerability."
 - **Alternative**: Open a regular issue with the title
   `[SECURITY] <short summary>` and the maintainer will convert it to a

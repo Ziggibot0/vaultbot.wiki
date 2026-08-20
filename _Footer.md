@@ -1,5 +1,5 @@
 ---
 
 VaultBot is MIT-licensed. See
-[LICENSE](https://github.com/ziggibot-uni/vaultbot/blob/main/LICENSE).
-Source: [ziggibot-uni/vaultbot](https://github.com/ziggibot-uni/vaultbot).
+[LICENSE](https://github.com/Ziggibot0/vaultbot/blob/main/LICENSE).
+Source: [Ziggibot0/vaultbot](https://github.com/Ziggibot0/vaultbot).

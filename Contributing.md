@@ -3,7 +3,7 @@
 Thanks for your interest in improving VaultBot. This page covers the
 practical bits: how to develop safely, what to commit, and what to keep
 private. The long-form version lives in
-[`CONTRIBUTING.md`](https://github.com/ziggibot-uni/vaultbot/blob/main/vaultbot/CONTRIBUTING.md)
+[`CONTRIBUTING.md`](https://github.com/Ziggibot0/vaultbot/blob/main/vaultbot/CONTRIBUTING.md)
 in the repo.
 
 ## The golden rule
@@ -178,36 +178,72 @@ This follows the standard GitHub inbound=outbound convention.
 ## Contributing via VaultBot (automated reports & diffs)
 
 VaultBot is designed to improve as a shared public good: when your
-VaultBot discovers a bug or has an idea for a fix, it can file an issue
-or open a draft pull request on this repository so the whole community
-benefits.
+VaultBot hits an obstacle it was already solving, it can file an issue
+(or, when you ask, open a pull request) so the whole community benefits.
 
-Every automated contribution **must**:
+### Opt-in, and cost-safe by design
+
+GitHub contribution is **off by default**. Out of the box your VaultBot
+is *pull-only* — it fetches updates and gives nothing back, not even an
+issue. This is your right, not a soft preference.
+
+Opt in with one toggle: **Settings → Allow contributions** (sets
+`VAULTBOT_ALLOW_CONTRIBUTIONS=true`). When it's on, your VaultBot can:
+
+- **File issues automatically** when it hits an obstacle it was already
+  solving (a bug, a broken procedure, a retrieval miss). This is cheap
+  and one-shot — it just tells the maintainer something's wrong and
+  roughly where to look.
+- **Submit pull requests** when *you* ask it to, or when a fix is a
+  natural byproduct of work it was already doing for you.
+
+**Your VaultBot never does the maintainer's work on your dime.** It won't
+scan the project's issue tracker and pick up tickets on its own. Filing
+an issue is the default "give back"; solving is the exception, and only
+when asked.
+
+### The cost ladder
+
+| Action | Cost | When |
+|--------|------|------|
+| Pull updates (`vaultbot_sync`) | ~free | Always (default) |
+| File an issue | ~free (one-shot) | Automatic, when it hits an obstacle it was already solving |
+| Submit a PR | Expensive (CI + review) | Only when you ask, or a natural byproduct of its own work |
+| Scan the backlog and fix tickets | Expensive + parasitic | NEVER |
+
+### Which account does the work?
+
+Your VaultBot uses whatever GitHub account you're signed into
+(`gh auth login`). The maintainer's community VaultBot uses a separate
+bot account so the human maintainer can approve its PRs (GitHub forbids
+approving your own). No one force-pushes — every change goes through a
+PR and CI, including the maintainer's own.
+
+### Every automated contribution **must**
 
 1. **Contain no personal or vault data.** Bug reports and diffs must not
    include notes, chat logs, identity files, session history, or `.env`
    contents.
-2. **Be filed as a draft.** The maintainer reviews every contribution
-   manually; nothing auto-merges.
+2. **Be reviewed before merge.** The maintainer reviews every
+   contribution manually; nothing auto-merges.
 3. **Carry the licensing confirmation.** The report or PR body should
    state that the contribution is offered under MIT.
 
 ### The `submit_contribution` tool
 
-1. **Set up a GitHub token.** Create a personal access token with `repo`
-   scope at https://github.com/settings/tokens and add it to your `.env`:
-   ```
-   GITHUB_TOKEN=ghp_your_token_here
-   GITHUB_USERNAME=your_github_username
-   ```
-2. **Ask your VaultBot to submit.** Tell it something like:
+1. **Sign in to GitHub.** Run `gh auth login` (the installer does this
+   for you). VaultBot uses the `gh` CLI for auth, so you never manage a
+   personal access token by hand.
+2. **Opt in.** Enable **Settings → Allow contributions**.
+3. **Ask your VaultBot to submit.** Tell it something like:
    > "Submit your changes to the GitHub repo as a PR"
-3. **What happens.** VaultBot will stage the uncommitted changes, create
-   a contribution branch, commit and push to origin, open a pull request
-   targeting `main`, and switch back to your `main` branch.
-4. **Review.** The maintainer reviews every PR manually. Nothing
+4. **What happens.** VaultBot runs the CI hard gates locally (ruff +
+   pytest), stages the uncommitted changes, creates a contribution
+   branch, commits and pushes, opens a pull request targeting `main`,
+   and switches back to your `main` branch.
+5. **Review.** The maintainer reviews every PR manually. Nothing
    auto-merges. If your change benefits the community, it ships.
 
-The tool will refuse to run without a `GITHUB_TOKEN` and will never
-include vault contents, chat logs, or personal data — only the code
-files you've changed.
+The tool will refuse to run without `gh` auth or the opt-in setting, and
+will never include vault contents, chat logs, or personal data — only
+the code files you've changed.

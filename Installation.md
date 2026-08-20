@@ -27,7 +27,7 @@ Open a terminal and paste **one line**:
 ### Windows (PowerShell)
 
 ```powershell
-irm https://github.com/ziggibot-uni/vaultbot/raw/main/vaultbot/setup.ps1 | iex
+irm https://github.com/Ziggibot0/vaultbot/raw/main/vaultbot/setup.ps1 | iex
 ```
 
 > **Don't know how to open PowerShell?** Press the Windows key, type
@@ -37,7 +37,7 @@ irm https://github.com/ziggibot-uni/vaultbot/raw/main/vaultbot/setup.ps1 | iex
 ### macOS / Linux
 
 ```bash
-curl -fsSL https://github.com/ziggibot-uni/vaultbot/raw/main/vaultbot/setup.sh | bash
+curl -fsSL https://github.com/Ziggibot0/vaultbot/raw/main/vaultbot/setup.sh | bash
 ```
 
 ## What the installer does
@@ -116,7 +116,7 @@ backend** button in the VaultBot settings panel
 If you'd rather set up manually — typically because you cloned a fork:
 
 ```bash
-git clone https://github.com/ziggibot-uni/vaultbot.git
+git clone https://github.com/Ziggibot0/vaultbot.git
 cd vaultbot
 python -m venv vaultbot_venv
 # No activation needed — invoke the venv's python directly:

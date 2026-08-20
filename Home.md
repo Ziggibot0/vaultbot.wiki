@@ -82,15 +82,15 @@ Two pillars:
 
 ## Project links
 
-- **Source code:** [ziggibot-uni/vaultbot](https://github.com/ziggibot-uni/vaultbot)
-- **Issues:** [GitHub Issues](https://github.com/ziggibot-uni/vaultbot/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/ziggibot-uni/vaultbot/discussions)
-- **License:** MIT — see [LICENSE](https://github.com/ziggibot-uni/vaultbot/blob/main/LICENSE)
-- **Security:** see [[Safety-and-Security]] and [SECURITY.md](https://github.com/ziggibot-uni/vaultbot/blob/main/vaultbot/SECURITY.md)
+- **Source code:** [Ziggibot0/vaultbot](https://github.com/Ziggibot0/vaultbot)
+- **Issues:** [GitHub Issues](https://github.com/Ziggibot0/vaultbot/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/Ziggibot0/vaultbot/discussions)
+- **License:** MIT — see [LICENSE](https://github.com/Ziggibot0/vaultbot/blob/main/LICENSE)
+- **Security:** see [[Safety-and-Security]] and [SECURITY.md](https://github.com/Ziggibot0/vaultbot/blob/main/vaultbot/SECURITY.md)
 
 ## Project founder & custodian
 
-**ziggibot-uni** is the project founder and custodian, and the sole merge
-authority for this repository. Final say on project direction and what
-ships. No copyright assignment is required from contributors — see
-[[Contributing]].
+**Sean Kellogg** (`Ziggibot0`) is the project founder and custodian, and
+the sole merge authority for this repository. Final say on project
+direction and what ships. No copyright assignment is required from
+contributors — see [[Contributing]].

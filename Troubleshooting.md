@@ -21,8 +21,8 @@ exactly what's missing (Python, Ollama, or the environment) with
 download buttons. Or re-run the one-liner install command to finish
 setup.
 
-- Windows: `irm https://github.com/ziggibot-uni/vaultbot/raw/main/vaultbot/setup.ps1 | iex`
-- macOS / Linux: `curl -fsSL https://github.com/ziggibot-uni/vaultbot/raw/main/vaultbot/setup.sh | bash`
+- Windows: `irm https://github.com/Ziggibot0/vaultbot/raw/main/vaultbot/setup.ps1 | iex`
+- macOS / Linux: `curl -fsSL https://github.com/Ziggibot0/vaultbot/raw/main/vaultbot/setup.sh | bash`
 
 ## Model download is slow or fails
 
@@ -86,7 +86,7 @@ the cloud backend. The error tells you exactly what's missing.
 
 ## Still stuck
 
-Open a [GitHub Issue](https://github.com/ziggibot-uni/vaultbot/issues)
+Open a [GitHub Issue](https://github.com/Ziggibot0/vaultbot/issues)
 with:
 - What you expected
 - What happened
